@@ -16,5 +16,5 @@ This creates a structure `in` containing input to the `run_simulation.m`, which 
 
 The function can be used for simulations of 2-phase materials and arbitrary number of grains. It was not memory-optimized for large-scale simulations, though.
 
-Every function is commented to such detail that the input and output is clearly defined but the simulations as in the published paper do not require other.
+Every function is commented to such detail that the input and output is clearly defined. The *simulations* as in the published paper do not require other functinos but the mentioned ones, where `make_input.m` is set appropriately.
 
